@@ -138,12 +138,12 @@ export default function AuthPage({ initialMode, onBack, onSuccess }) {
           {mode === 'login' ? (
             <>
               Don't have an account?
-              <a onClick={() => switchMode('signup')}> Sign Up</a>
+              <a href='#' onClick={() => switchMode('signup')}> Sign Up</a>
             </>
           ) : (
             <>
               Already signed up?
-              <a onClick={() => switchMode('login')}> Login</a>
+              <a href = '#' onClick={() => switchMode('login')}> Login</a>
             </>
           )}
         </div>
