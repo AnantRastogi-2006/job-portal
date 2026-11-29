@@ -50,6 +50,9 @@ export const parseSalaryRange = (text) => {
 };
 
 export function filterJobs(jobs, filters) {
+  // Null-safe: agar jobs array nahi hai (API fail), to khaali list do.
+  if (!Array.isArray(jobs)) return [];
+
   const {
     searchQuery, locationQuery, jobTypeFilters, experienceFilters,
     workModeFilters, skillFilters, salaryMax,
