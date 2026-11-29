@@ -71,5 +71,8 @@ frontend/src/
 | POST | /api/applications | job seeker only |
 
 ## Team
-- [Name 1] - [what they built]
-- [Name 2] - [what they built]
+## Team hireX
+- Anant Rastogi: Backend lead (servlets, JDBC, role security, deployment)
+- Nitish Kumar: Frontend (React pages, components, hooks, filters)
+- Divyesh Sinha: Database and tests (MySQL schema, ER design, Jest tests)
+- Yashwant Chauhan: UI/UX and documentation (screens, responsive design, README)
