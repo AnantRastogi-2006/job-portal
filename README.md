@@ -1,4 +1,4 @@
-# JobHub - Job Portal
+git add README.md# JobHub - Job Portal
 
 A job portal where **employers** post jobs and **job seekers** apply for them.
 Built with **React** (frontend) and **Java Servlets + JSP + JDBC + MySQL** (backend).
